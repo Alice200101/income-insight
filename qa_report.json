@@ -1,0 +1,103 @@
+{
+  "verdict": "SHIP_IT",
+  "overall_score": 96.7,
+  "areas": {
+    "build": {
+      "score": 100,
+      "verdict": "PASS",
+      "details": "Build succeeded",
+      "issues": []
+    },
+    "files": {
+      "score": 97,
+      "verdict": "PASS",
+      "details": "17 files checked",
+      "issues": [
+        {
+          "severity": "warning",
+          "description": "Placeholder/unfinished content in src/components/IncomeCalculator.tsx: placeholder",
+          "file": "src/components/IncomeCalculator.tsx"
+        }
+      ]
+    },
+    "security": {
+      "score": 100,
+      "verdict": "PASS",
+      "details": "Scanned 17 files",
+      "issues": []
+    },
+    "analytics": {
+      "score": 100,
+      "verdict": "PASS",
+      "details": "8 event calls found",
+      "issues": []
+    },
+    "seo": {
+      "score": 100,
+      "verdict": "PASS",
+      "details": "Checked 3 layout/page files",
+      "issues": []
+    },
+    "ux": {
+      "score": 100,
+      "verdict": "PASS",
+      "details": "Checked 7 component files",
+      "issues": []
+    },
+    "code_quality": {
+      "score": 97,
+      "verdict": "PASS",
+      "details": "Checked 10 TS/TSX files",
+      "issues": [
+        {
+          "severity": "info",
+          "description": "src/components/IncomeCalculator.tsx: 290 lines (>200)",
+          "file": "src/components/IncomeCalculator.tsx"
+        }
+      ]
+    },
+    "prd_compliance": {
+      "score": 85,
+      "verdict": "PASS",
+      "details": "{\"Income Entry and Percentile Calculation\": \"IMPLEMENTED\"}",
+      "issues": [
+        {
+          "severity": "warning",
+          "description": "Input validation for annual income is not explicitly mentioned in the provided code.",
+          "file": "src/components/IncomeCalculator.tsx",
+          "fix": "Implement input validation to ensure the annual income entered is a positive number."
+        },
+        {
+          "severity": "info",
+          "description": "The animated bar chart for displaying percentile rank is mentioned but not detailed in the provided code.",
+          "file": "src/components/IncomeCalculator.tsx",
+          "fix": "Ensure that the animated bar chart is visually appealing and accurately reflects the percentile rank."
+        }
+      ]
+    }
+  },
+  "blockers": [],
+  "warnings": [
+    "Placeholder/unfinished content in src/components/IncomeCalculator.tsx: placeholder",
+    "Input validation for annual income is not explicitly mentioned in the provided code."
+  ],
+  "suggestions": [
+    "src/components/IncomeCalculator.tsx: 290 lines (>200)",
+    "The animated bar chart for displaying percentile rank is mentioned but not detailed in the provided code."
+  ],
+  "fix_instructions": [
+    {
+      "severity": "warning",
+      "description": "Input validation for annual income is not explicitly mentioned in the provided code.",
+      "file": "src/components/IncomeCalculator.tsx",
+      "fix": "Implement input validation to ensure the annual income entered is a positive number."
+    },
+    {
+      "severity": "info",
+      "description": "The animated bar chart for displaying percentile rank is mentioned but not detailed in the provided code.",
+      "file": "src/components/IncomeCalculator.tsx",
+      "fix": "Ensure that the animated bar chart is visually appealing and accurately reflects the percentile rank."
+    }
+  ],
+  "checked_at": "2026-04-13T09:19:05.980694"
+}
